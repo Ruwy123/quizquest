@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz Quest</title>
+
+    <link rel="stylesheet" href="css/styles.css" />
+
+
+  </head>
+
+  <body>
+    <main class="app">
+      <div id='stars'></div>
+<div class="glow"></div>
+      <section class="dashboard-container">
+        <h1 class="logo">Quiz Quest</h1>
+
+        <div class="stats-grid">
+          <div class="stat-card" id="level">
+            <p>Level</p>
+            <h2 id="levelval"></h2>
+          </div>
+
+          <div class="stat-card" id="XP">
+            <p>XP</p>
+            <h2>0/100</h2>
+          </div>
+
+          <div class="stat-card" id="high-score">
+            <p>High Score</p>
+            <h2 id="highval">0</h2>
+          </div>
+
+          <div class="stat-card" id="achievement">
+            <p>Achievements</p>
+            <h2 id="achieve">0</h2>
+          </div>
+        </div>
+        <!--modes grid-->
+        <div class="modes-grid">
+          <button class="mode-card" id="classic">
+            <div class="icon">🎯</div>
+            <h2>Classic</h2>
+            <p>10 questions, 15 seconds each</p>
+          </button>
+
+          <button class="mode-card" id="timeattack">
+            <div class="icon">⚡</div>
+            <h2>Time Attack</h2>
+            <p>60 seconds — score as many as possible</p>
+          </button>
+
+          <button class="mode-card" id="survival">
+            <div class="icon">🛡️</div>
+            <h2>Survival</h2>
+            <p>3 lives — questions get harder</p>
+          </button>
+
+          <button class="mode-card" id="daily">
+            <div class="icon">🏆</div>
+            <h2>Daily</h2>
+            <p>Special challenge</p>
+          </button>
+        </div>
+        <button class="view-profile-button">View Profile</button>
+      </section>
+
+      <!-- Quiz Screen (hidden by default) -->
+     
+      <section class="questions-container" aria-hidden="true">
+        
+
+        <div class="question-card question-animation" id="question-card">
+          <div class="scroll-content">
+ <div class="scores">
+            <div>Score: <span id="score">0</span></div>
+            
+             <div  class="streak">
+ <img src="images/fire.png" alt="fire" class="icons">
+   <div id="streak"> 
+             
+              streak</div>
+             </div>
+          
+          </div>
+           <div class="progress-wrap">
+          <div id="progress" class="progress-bar"></div>
+        </div>
+          <div class="headerQ">
+<div class="question-header">
+            <p class="title" id="title">Question 1 of 10</p>
+            <div class="timer" >
+              <div id="timer" class="timer-text">
+ <div class="timer-fill"></div>
+              </div>
+             
+            </div>
+          </div>
+
+          <h2 class="question" id="question">Question text</h2>
+          </div>
+          
+
+          <div class="powers">
+            <button class="power-btn" id="fifty">
+              50/50 <span id="fifty-count">2</span>
+            </button>
+            <button class="power-btn" id="addtime">
+
+             ⏰ +10s <span id="addtime-count">3</span>
+            </button>
+            <button class="power-btn" id="skip">
+              ⏩Skip <span id="skip-count">2</span>
+            </button>
+          </div>
+
+          <div class="answers-grid" id="answers-grid" aria-live="polite">
+            <!-- answers injected here -->
+          </div>
+
+          
+            <button id="next" class="next-btn" style="display: none">
+              Next
+            </button>
+          </div>
+         
+           
+       
+      </section>
+
+      <!-- End screen -->
+      <section class="end-screen" id="end-screen" aria-hidden="true">
+        <h2>Quest Complete!</h2>
+        <div class="result-stats">
+          <p>Final Score: <span id="final-score">0</span></p>
+          <p>Accuracy: <span id="final-accuracy">0%</span></p>
+          <p>Best Streak: <span id="final-streak">0</span></p>
+          <p>XP gained: <span id="xp-gained">0</span></p>
+        </div>
+
+        <div class="end-actions">
+          <button id="play-again">Play Again</button>
+          <button id="back-menu">Main Menu</button>
+        </div>
+        
+      </section>
+    <!--achievement-->
+    <div class="achievement-popup" id="achievement-popup" >
+      <div class="achievement-name">🏆New Achievement Unlocked</div>
+      <div id="achievement-info"></div>
+    </div>
+    </main>
+        <script type="text/javascript" src='js/particles.min.js'></script>
+     <script type="text/javascript" src='js/particles.js'></script>
+
+    <script type="text/javascript" src="js/script.js"></script>
+   
+
+
+  </body>
+</html>
+
